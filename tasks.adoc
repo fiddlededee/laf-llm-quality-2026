@@ -1,0 +1,6 @@
+* *checkSpelling*: Checks spelling
+* *fodt2All*: Converts notes from FODT (LibreOffice) to all formats, needs FODT file, created with makeOD, needs LibreOffice and Kotlin installed
+* *makeHTML*: Creates HTML version of presentation
+* *makeIndex*: Compiles index file
+* *makeOD*: Creates OD (fodt) version of presentation with notes
+* *makePDF*: Creates PDF from HTML version of the presentation

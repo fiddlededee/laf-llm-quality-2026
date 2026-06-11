@@ -1,0 +1,16 @@
+@startuml
+skinparam 200 dpi
+hide methods
+
+class "Вопрос" {
+  ...
+}
+
+class "Ответ" {
+  + isCorrect: boolean
+  ...
+}
+
+Вопрос "1"--"*" Ответ
+
+@enduml

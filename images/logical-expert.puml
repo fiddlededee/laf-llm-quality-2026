@@ -1,0 +1,15 @@
+@startuml
+skinparam 200 dpi
+hide methods
+
+class "Вопрос" {
+  + correctAnswer
+}
+
+class "Дистрактор" {
+  ...
+}
+
+Вопрос "1"--"*" Дистрактор
+
+@enduml
